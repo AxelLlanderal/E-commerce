@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.logo-header {
+  height: 60px;
+  width: auto;
+}
+
+.titulo-header {
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+.producto-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.producto-img {
+  width: 80%;
+  height: 200px;
+  object-fit: contain;
+  background-color: #f8f9fa;
+  padding: 10px;
+}
+
+.card-title {
+  min-height: 48px;
+}
+
+.carrito-box {
+  border-radius: 15px;
+}
+
+.footer-custom {
+  background: linear-gradient(90deg, #0d6efd, #0a58ca);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 50px;
+  letter-spacing: 0.5px;
+}
